@@ -1,0 +1,26 @@
+<h2>Nueva clínica</h2>
+
+<form (ngSubmit)="guardarClinica()">
+  <div>
+    <label>Nombre: </label>
+    <input [(ngModel)]="clinica.nombre" name="nombre" required>
+  </div>
+
+  <div>
+    <label>Dirección: </label>
+    <input [(ngModel)]="clinica.direccion" name="direccion" required>
+  </div>
+
+  <div>
+    <label>Teléfono: </label>
+    <input [(ngModel)]="clinica.telefono" name="telefono" required>
+  </div>
+
+  <div>
+    <label>Ciudad: </label>
+    <input [(ngModel)]="clinica.ciudad" name="ciudad" required>
+  </div>
+
+  <button type="submit">Guardar</button>
+  <button type="button" (click)="router.navigate(['/clinicas'])">Cancelar</button>
+</form>
